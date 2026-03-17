@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="795b6b9b8327f210da89c765eeaad33d" sys_domain="global" table="x_722079_compani_0_companies_house" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>company_number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>e865d0ab832bf210da89c765eeaad3fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>company_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>a465d0ab832bf210da89c765eeaad3fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_accounts</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>2c65d0ab832bf210da89c765eeaad3fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>next_accounts</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>a065d0ab832bf210da89c765eeaad3fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>2865d0ab832bf210da89c765eeaad3fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>type</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>ac65d0ab832bf210da89c765eeaad3fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>company_status</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>2465d0ab832bf210da89c765eeaad3fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_synced</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 15:13:04</sys_created_on>
+            <sys_id>a865d0ab832bf210da89c765eeaad3fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_722079_compani_0_companies_house" sys_domain="global" view="Default view">795b6b9b8327f210da89c765eeaad33d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 15:13:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_722079_compani_0_companies_house</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-16 12:09:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>795b6b9b8327f210da89c765eeaad33d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_722079_compani_0_companies_house</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+            <sys_update_name>sys_ui_section_795b6b9b8327f210da89c765eeaad33d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-16 12:09:23</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

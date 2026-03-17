@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_trigger_template">
+    <sys_hub_trigger_template action="INSERT_OR_UPDATE">
+        <accessible_from>public</accessible_from>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <category display_value="Scheduled">ec965da4c3d322002841b63b12d3ae01</category>
+        <comment/>
+        <description/>
+        <name>Companies House</name>
+        <order>0</order>
+        <published_trigger_id>12d03317af67f210a6174810b24a97bb</published_trigger_id>
+        <source_trigger/>
+        <state>published</state>
+        <sys_class_name>sys_hub_trigger_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 12:33:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2cc0bfd38367f210da89c765eeaad312</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Companies House</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+        <sys_update_name>sys_hub_trigger_template_2cc0bfd38367f210da89c765eeaad312</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 12:33:26</sys_updated_on>
+        <template_properties/>
+        <trigger_category/>
+        <trigger_definition display_value="Recurrence">7b3308f67fd21210a652b9277c8665f0</trigger_definition>
+        <trigger_values>[{"name":"time_zone","label":"Time zone","type":"string","displayValue":"floating","value":"floating","readOnly":false,"extendable":false},{"name":"start_date_and_time","label":"Start date and time","type":"glide_date_time","displayValue":"2026/03/16 12:33:10","value":"2026/03/16 12:33:10","readOnly":false,"extendable":false},{"name":"recurrence","label":"Repeat","type":"choice","displayValue":"weekly","value":"weekly","readOnly":false,"extendable":false},{"name":"relative_week","label":null,"type":"choice","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"day_of_month","label":"Fixed day","type":"integer","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"days_of_the_week","label":"Days of the week","type":"day_of_week","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"end","label":"End","type":"choice","displayValue":"no_end_date","value":"no_end_date","readOnly":false,"extendable":false},{"name":"end_date_time","label":"Date and Time","type":"glide_date_time","displayValue":"","value":"","readOnly":false,"extendable":false},{"name":"repeat_month","label":"Every","type":"month_of_year","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"relative_weekday","label":"Relative weekday","type":"day_of_week","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"frequency","label":"Every","type":"glide_duration","displayValue":"1","value":"1","readOnly":false,"extendable":false},{"name":"day_selection","label":"on","type":"choice","displayValue":"","value":"","readOnly":false,"extendable":false},{"name":"repeat","label":"Every","type":"glide_duration","displayValue":"00:00:00","value":"00:00:00","readOnly":false,"extendable":false}]</trigger_values>
+        <type>recurrence</type>
+    </sys_hub_trigger_template>
+    <sys_translated_text action="delete_multiple" query="documentkey=2cc0bfd38367f210da89c765eeaad312"/>
+</record_update>

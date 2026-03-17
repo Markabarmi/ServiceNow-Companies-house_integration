@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2d5babdb8327f210da89c765eeaad303" label="Companies House" max_length="40" name="x_722079_compani_0_companies_house" type="collection">
+        <element label="Company Status" max_length="40" name="company_status" type="string"/>
+        <element label="Last Synced" max_length="40" name="last_synced" type="string"/>
+        <element display="true" label="Company Number" max_length="40" name="company_number" type="string" unique="true"/>
+        <element label="Last Accounts" max_length="40" name="last_accounts" type="glide_date"/>
+        <element label="Type" max_length="40" name="type" type="string"/>
+        <element label="Company Name" max_length="40" name="company_name" type="string"/>
+        <element label="Next Accounts" max_length="40" name="next_accounts" type="glide_date"/>
+        <index name="index" unique="true">
+            <element name="company_number"/>
+        </index>
+    </element>
+</database>

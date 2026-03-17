@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="DELETE">
+        <name>CH auth</name>
+        <password>﷞﷟﷒aabde28283633210da89c765eeaad3e6﷬﷔1﷬﷭RZTngZ60PQ2edxZUpIPHgQ==1eUsYGv55qCioHg-LmVw6gs=﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 19:34:10</sys_created_on>
+        <sys_id>d077c05f8323b210da89c765eeaad3b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CH auth</sys_name>
+        <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_d077c05f8323b210da89c765eeaad3b8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 19:34:10</sys_updated_on>
+        <username>f0e551fc-fafb-4260-8f25-cedaacd7cabe</username>
+    </sys_auth_profile_basic>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</application>
+        <file_path/>
+        <instance_id>34602b4c93b026d0611eddd548373c3d</instance_id>
+        <instance_name>dev316617</instance_name>
+        <name>sys_auth_profile_basic_d077c05f8323b210da89c765eeaad3b8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic"><sys_auth_profile_basic action="INSERT_OR_UPDATE"><name>CH auth</name><password>﷞﷟﷒aabde28283633210da89c765eeaad3e6﷬﷔1﷬﷭RZTngZ60PQ2edxZUpIPHgQ==1eUsYGv55qCioHg-LmVw6gs=﷮﷯</password><sys_class_name>sys_auth_profile_basic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-15 19:34:10</sys_created_on><sys_id>d077c05f8323b210da89c765eeaad3b8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>CH auth</sys_name><sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package><sys_policy/><sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope><sys_update_name>sys_auth_profile_basic_d077c05f8323b210da89c765eeaad3b8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-15 19:34:10</sys_updated_on><username>f0e551fc-fafb-4260-8f25-cedaacd7cabe</username></sys_auth_profile_basic></record_update>]]></payload>
+        <payload_hash>-385730274</payload_hash>
+        <record_name>CH auth</record_name>
+        <reverted_from/>
+        <source>ebcfdb87836f7210da89c765eeaad3ee</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 19:34:10</sys_created_on>
+        <sys_id>af87845f8323b210da89c765eeaad303</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf2fde1da0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 19:34:10</sys_updated_on>
+        <type>Basic Auth Configuration</type>
+        <update_guid>2787845fda23b2100574d804c6021003</update_guid>
+        <update_guid_history>2787845fda23b2100574d804c6021003:-385730274</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-15 20:07:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_auth_profile_basic">sys_auth_profile_basic</sys_db_object>
+        <sys_id>13ecd04f680346a6885c224a75749424</sys_id>
+        <sys_metadata>d077c05f8323b210da89c765eeaad3b8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CH auth</sys_name>
+        <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+        <sys_scope_delete display_value="">26dd579ef498470a874c79894a5316f9</sys_scope_delete>
+        <sys_update_name>sys_auth_profile_basic_d077c05f8323b210da89c765eeaad3b8</sys_update_name>
+        <sys_update_version display_value="sys_auth_profile_basic_d077c05f8323b210da89c765eeaad3b8">af87845f8323b210da89c765eeaad303</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-15 20:07:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

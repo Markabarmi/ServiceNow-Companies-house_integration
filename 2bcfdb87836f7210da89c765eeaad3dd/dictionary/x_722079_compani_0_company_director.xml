@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="32ad90e7836bf210da89c765eeaad3a6" label="Company Director" max_length="40" name="x_722079_compani_0_company_director" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Role" max_length="40" name="role" type="string"/>
+        <element label="Core Company" max_length="32" name="core_company" reference="core_company" type="reference"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Person Number" max_length="40" name="person_number" type="string"/>
+        <element label="Company" max_length="32" name="company" reference="x_722079_compani_0_companies_house" type="reference"/>
+        <element label="Appointed On" max_length="40" name="appointed_on" type="glide_date"/>
+        <index name="index">
+            <element name="company"/>
+        </index>
+        <index name="index2">
+            <element name="core_company"/>
+        </index>
+    </element>
+</database>
