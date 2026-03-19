@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="DELETE">
+        <action_name/>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>current.u_company_number != ''</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Companies House</name>
+        <onclick/>
+        <order>100</order>
+        <script><![CDATA[(function executeAction(/*GlideRecord*/ current, /*GlideParameters*/ params) {
+
+    try {
+        // Retrieve the flow by its internal name/scope path
+        // Update 'global.companies_house_flow' to match your flow's sys_name
+        var flowName = 'x_722079_compani_0.companies_house';
+
+        // Build the input parameters to pass into the flow
+        var inputs = {};
+        inputs['company_sys_id'] = current.getUniqueValue();
+        inputs['company_name']   = current.getValue('name');
+        inputs['company_number'] = current.getValue('u_company_numberr'); // adjust field name as needed
+
+        // Trigger the flow asynchronously
+        sn_fd.FlowAPI.startFlow(flowName, inputs);
+
+        // Provide user feedback via GlideSession message
+        gs.addInfoMessage('Companies House lookup has been initiated for <b>' + current.getDisplayValue('name') + '</b>.');
+
+    } catch (e) {
+        gs.addErrorMessage('Failed to trigger Companies House flow: ' + e.getMessage());
+        gs.error('UI Action - Companies House Flow Error: ' + e.getMessage());
+    }
+
+})(current, params);]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 20:37:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fc427fcc8377f210da89c765eeaad35a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Companies House</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+        <sys_update_name>sys_ui_action_fc427fcc8377f210da89c765eeaad35a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 20:45:05</sys_updated_on>
+        <table>core_company</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</application>
+        <file_path/>
+        <instance_id>34602b4c93b026d0611eddd548373c3d</instance_id>
+        <instance_name>dev316617</instance_name>
+        <name>sys_ui_action_fc427fcc8377f210da89c765eeaad35a</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name/&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;false&lt;/client&gt;&lt;client_script_v2&gt;&lt;![CDATA[function onClick(g_form) {
+
+}]]&gt;&lt;/client_script_v2&gt;&lt;comments/&gt;&lt;condition&gt;current.u_company_number != ''&lt;/condition&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_v2&gt;false&lt;/form_button_v2&gt;&lt;form_context_menu&gt;false&lt;/form_context_menu&gt;&lt;form_link&gt;false&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style/&gt;&lt;format_for_configurable_workspace&gt;false&lt;/format_for_configurable_workspace&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;Companies House&lt;/name&gt;&lt;onclick/&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[(function executeAction(/*GlideRecord*/ current, /*GlideParameters*/ params) {
+
+    try {
+        // Retrieve the flow by its internal name/scope path
+        // Update 'global.companies_house_flow' to match your flow's sys_name
+        var flowName = 'x_722079_compani_0.companies_house';
+
+        // Build the input parameters to pass into the flow
+        var inputs = {};
+        inputs['company_sys_id'] = current.getUniqueValue();
+        inputs['company_name']   = current.getValue('name');
+        inputs['company_number'] = current.getValue('u_company_numberr'); // adjust field name as needed
+
+        // Trigger the flow asynchronously
+        sn_fd.FlowAPI.startFlow(flowName, inputs);
+
+        // Provide user feedback via GlideSession message
+        gs.addInfoMessage('Companies House lookup has been initiated for &lt;b&gt;' + current.getDisplayValue('name') + '&lt;/b&gt;.');
+
+    } catch (e) {
+        gs.addErrorMessage('Failed to trigger Companies House flow: ' + e.getMessage());
+        gs.error('UI Action - Companies House Flow Error: ' + e.getMessage());
+    }
+
+})(current, params);]]&gt;&lt;/script&gt;&lt;show_insert&gt;true&lt;/show_insert&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;true&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-03-18 20:37:23&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fc427fcc8377f210da89c765eeaad35a&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Companies House&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Companies House" source="x_722079_compani_0"&gt;2bcfdb87836f7210da89c765eeaad3dd&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Companies House"&gt;2bcfdb87836f7210da89c765eeaad3dd&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_fc427fcc8377f210da89c765eeaad35a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-03-18 20:45:05&lt;/sys_updated_on&gt;&lt;table&gt;core_company&lt;/table&gt;&lt;ui11_compatible&gt;true&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1924200503</payload_hash>
+        <record_name>Companies House</record_name>
+        <reverted_from/>
+        <source>ba413b4c8377f210da89c765eeaad3df</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 20:45:05</sys_created_on>
+        <sys_id>a784b3c083b7f210da89c765eeaad310</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d02b1e0e30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 20:45:05</sys_updated_on>
+        <type>UI Action</type>
+        <update_guid>eb84b3c05fb7f2106be358f2981e390f</update_guid>
+        <update_guid_history>eb84b3c05fb7f2106be358f2981e390f:1924200503,a734ff8007b7f210360977c3d935685c:1338817718,e363ff8c0177f210ed657957c414f2d7:-205751430,b6c2bb00d5b7f210efa28c02d4f70d10:-63996985</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 20:47:45</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action">sys_ui_action</sys_db_object>
+        <sys_id>12893994e9534bebb1f0d98acb57b8c1</sys_id>
+        <sys_metadata>fc427fcc8377f210da89c765eeaad35a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Companies House</sys_name>
+        <sys_package display_value="Companies House" source="x_722079_compani_0">2bcfdb87836f7210da89c765eeaad3dd</sys_package>
+        <sys_parent display_value="Core Company">6b73c833e13222108bb2327e62588650</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Companies House">2bcfdb87836f7210da89c765eeaad3dd</sys_scope>
+        <sys_scope_delete display_value="">26dd579ef498470a874c79894a5316f9</sys_scope_delete>
+        <sys_update_name>sys_ui_action_fc427fcc8377f210da89c765eeaad35a</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_fc427fcc8377f210da89c765eeaad35a">a784b3c083b7f210da89c765eeaad310</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 20:47:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
